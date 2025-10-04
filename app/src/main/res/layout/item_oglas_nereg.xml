@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Slika oglasa -->
+        <ImageView
+            android:id="@+id/ivOglas"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop"
+            android:contentDescription="Slika oglasa"
+            android:src="@drawable/car_placeholder"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Naslov oglasa -->
+        <TextView
+            android:id="@+id/tvNaslov"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Naslov oglasa"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="@android:color/black" />
+
+        <!-- Opis -->
+        <TextView
+            android:id="@+id/tvOpis"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Opis oglasa"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_marginTop="4dp" />
+
+        <!-- Cena -->
+        <TextView
+            android:id="@+id/tvCena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cena: 0.00 €"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="@android:color/holo_red_dark"
+            android:layout_marginTop="6dp" />
+
+        <!-- Lokacija -->
+        <TextView
+            android:id="@+id/tvLokacija"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lokacija"
+            android:textSize="14sp"
+            android:textColor="@android:color/black"
+            android:layout_marginTop="4dp" />
+
+
+
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

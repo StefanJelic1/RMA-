@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Naslov oglasa -->
+        <EditText
+            android:id="@+id/naslovInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Naslov oglasa"
+            android:inputType="text" />
+
+        <!-- Opis oglasa -->
+        <EditText
+            android:id="@+id/opisInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Opis oglasa"
+            android:inputType="textMultiLine"
+            android:minLines="3"
+            android:gravity="top" />
+
+        <!-- Lokacija -->
+        <EditText
+            android:id="@+id/lokacijaInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Lokacija"
+            android:inputType="text" />
+
+        <!-- Cena -->
+        <EditText
+            android:id="@+id/cenaInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Cena"
+            android:inputType="numberDecimal" />
+
+        <!-- Vlasnik ID -->
+        <EditText
+            android:id="@+id/vlasnikIdInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Vlasnik ID"
+            android:inputType="number" />
+
+        <!-- ImageView za prikaz izabrane slike -->
+        <ImageView
+            android:id="@+id/slikaPreview"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="16dp"
+            android:scaleType="centerCrop"
+            android:background="@color/white"
+            android:src="@drawable/car_placeholder" />
+
+        <!-- Dugme za dodavanje oglasa -->
+        <Button
+            android:id="@+id/dodajOglasButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dodaj Oglas"
+            android:layout_marginTop="16dp" />
+
+        <!-- Dugme za otkazivanje -->
+        <Button
+            android:id="@+id/cancelButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Otkazi"
+            android:layout_marginTop="8dp" />
+
+    </LinearLayout>
+</ScrollView>

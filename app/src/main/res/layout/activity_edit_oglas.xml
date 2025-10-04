@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/editOglasLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <!-- Naslov aktivnosti -->
+    <TextView
+        android:id="@+id/editOglasTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Izmeni Oglas"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- ImageView za sliku oglasa -->
+    <ImageView
+        android:id="@+id/ivSlika"
+        android:layout_width="0dp"
+        android:layout_height="200dp"
+        android:layout_marginTop="16dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/car_placeholder"
+        android:background="@drawable/car_placeholder"
+        app:layout_constraintTop_toBottomOf="@id/editOglasTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Naslov oglasa -->
+    <EditText
+        android:id="@+id/editNaslov"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Naslov oglasa"
+        android:layout_marginTop="12dp"
+        android:padding="10dp"
+        android:background="@drawable/rounded_edittext_background"
+        app:layout_constraintTop_toBottomOf="@id/ivSlika"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Opis oglasa -->
+    <EditText
+        android:id="@+id/editOpis"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Opis oglasa"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:background="@drawable/rounded_edittext_background"
+        android:inputType="textMultiLine"
+        app:layout_constraintTop_toBottomOf="@id/editNaslov"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Cena -->
+    <EditText
+        android:id="@+id/editCena"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Cena"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:background="@drawable/rounded_edittext_background"
+        app:layout_constraintTop_toBottomOf="@id/editOpis"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Lokacija -->
+    <EditText
+        android:id="@+id/editLokacija"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Lokacija"
+        android:layout_marginTop="10dp"
+        android:padding="10dp"
+        android:background="@drawable/rounded_edittext_background"
+        app:layout_constraintTop_toBottomOf="@id/editCena"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Dugme za čuvanje izmena -->
+    <Button
+        android:id="@+id/saveChangesButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Sačuvaj izmene"
+        android:textAllCaps="false"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/rounded_button_orange"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/editLokacija"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Dugme za odustajanje -->
+    <Button
+        android:id="@+id/cancelButton"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Odustani"
+        android:textAllCaps="false"
+        android:layout_marginTop="12dp"
+        android:background="@drawable/rounded_button_orange"
+        android:textColor="#FFFFFF"
+        app:layout_constraintTop_toBottomOf="@id/saveChangesButton"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
